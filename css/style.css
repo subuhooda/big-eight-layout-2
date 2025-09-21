@@ -1129,7 +1129,6 @@ color: #f5b754;
 
 /* ======= Header style ======= */
 .header {
-    height: 100vh;
     overflow: hidden;
 }
 .header .caption .o-hidden {
@@ -1231,7 +1230,7 @@ flex: 1;
 .slider-fade .item .caption {
     position: relative;
     z-index: 9;
-    padding: 200px 0; 
+    padding: 200px 0 130px 0; 
 }
 /* owl-theme owl-dots */
 .slider-fade .owl-theme .owl-d  ots {
@@ -6556,4 +6555,5 @@ height: 100% !important;
     .rating {
         align-self: flex-end;
     }
+
 }
