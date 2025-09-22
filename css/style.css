@@ -168,7 +168,7 @@ textarea {
     margin-bottom: 15px;
     padding: 18.5px 20px;
     height: auto;
-    background-color: #222;
+    background-color: #efefef;
     -webkit-box-shadow: none;
     box-shadow: none;
     display: block;
@@ -226,8 +226,7 @@ input[type="radio"],
 input[type="checkbox"] {
     display: inline;
 }
-input[type="date"]::-webkit-calendar-picker-indicator {
-    filter: invert(1);    
+input[type="date"]::-webkit-calendar-picker-indicator {   
     cursor: pointer;
   }
 /* submit and alert success  */
@@ -6557,3 +6556,4 @@ height: 100% !important;
     }
 
 }
+
